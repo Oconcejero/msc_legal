@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eliminar Cuenta y Datos — MSC (Mi Santa Cabeza)</title>
+  <link rel="icon" type="image/jpeg" href="assets/msc-logo.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="lang.js"></script>
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/msc-logo.jpg" alt="MSC Logo" class="brand-icon" />
+        <div class="brand-text">
+          <img src="assets/msc_logo_sgl.png" alt="MSC" class="brand-wordmark" />
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="privacy.html"><span class="lang-es">Privacidad</span><span class="lang-en">Privacy</span></a>
+        <a href="terms.html"><span class="lang-es">Términos</span><span class="lang-en">Terms</span></a>
+        <a href="eula.html">EULA</a>
+        <a href="delete-account.html" class="active"><span class="lang-es">Eliminar cuenta</span><span class="lang-en">Delete account</span></a>
+        <a href="support.html"><span class="lang-es">Soporte</span><span class="lang-en">Support</span></a>
+        <button class="lang-toggle" onclick="toggleLang()">🇬🇧 EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="doc-card lang-es">
+      <h1>Eliminación de Cuenta y Datos</h1>
+      <p class="doc-meta">MSC (Mi Santa Cabeza) · NekuLab</p>
+
+      <div class="callout callout-danger">
+        <strong>Borrado inmediato y permanente:</strong> puedes eliminar tu cuenta completa directamente desde la aplicación MSC en cualquier momento, sin esperas.
+      </div>
+
+      <h2>Opción 1: Desde la aplicación MSC (inmediato)</h2>
+      <ol>
+        <li>Abre la aplicación <strong>MSC (Mi Santa Cabeza)</strong> e inicia sesión con tu cuenta.</li>
+        <li>Pulsa tu <strong>foto y nombre de perfil</strong> en la esquina superior derecha.</li>
+        <li>Al final de los ajustes del perfil, pulsa en <strong>Zona de peligro</strong>.</li>
+        <li>Pulsa el botón <strong>ELIMINAR CUENTA COMPLETA</strong> y confirma la operación.</li>
+      </ol>
+
+      <h2>Opción 2: Solicitud por correo electrónico</h2>
+      <p>Si ya no tienes acceso a la aplicación, envíanos un correo desde la dirección con la que te registraste a <a href="mailto:misantacabeza@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20MSC">misantacabeza@gmail.com</a> con el asunto <em>"Solicitud de eliminación de cuenta MSC"</em>. Procesaremos la eliminación completa en un plazo máximo de 7 días.</p>
+
+      <h2>Qué datos se eliminan</h2>
+      <ul>
+        <li>Tu cuenta de autenticación (correo electrónico y credenciales en Supabase Auth).</li>
+        <li>Tu perfil (nombre visible y foto de avatar).</li>
+        <li>Todos tus proyectos creados.</li>
+        <li>Todas tus notas activas, completadas e historial (texto, imágenes y grabaciones de audio) tanto de la base de datos como de los buckets de almacenamiento.</li>
+      </ul>
+      <p>No conservamos copias de tus notas ni archivos tras confirmar la eliminación.</p>
+    </article>
+
+    <article class="doc-card lang-en">
+      <h1>Account &amp; Data Deletion</h1>
+      <p class="doc-meta">MSC (Mi Santa Cabeza) · NekuLab</p>
+
+      <div class="callout callout-danger">
+        <strong>Immediate &amp; permanent deletion:</strong> you can delete your entire account directly inside the MSC app at any time with immediate effect.
+      </div>
+
+      <h2>Option 1: Directly inside the MSC app (immediate)</h2>
+      <ol>
+        <li>Open the <strong>MSC (Mi Santa Cabeza)</strong> app and sign in to your account.</li>
+        <li>Tap your <strong>profile avatar &amp; name</strong> in the top-right corner.</li>
+        <li>At the bottom of your profile settings, tap <strong>Danger Zone</strong>.</li>
+        <li>Tap <strong>DELETE FULL ACCOUNT</strong> to permanently remove your account and data.</li>
+      </ol>
+
+      <h2>Option 2: Request by Email</h2>
+      <p>If you no longer have access to the app, send an email from your registered address to <a href="mailto:misantacabeza@gmail.com?subject=MSC%20Account%20Deletion%20Request">misantacabeza@gmail.com</a> with the subject <em>"MSC Account Deletion Request"</em>. We will permanently delete your account within 7 days.</p>
+
+      <h2>What Data Is Deleted</h2>
+      <ul>
+        <li>Your authentication account (email and credentials in Supabase Auth).</li>
+        <li>Your user profile (display name and profile photo).</li>
+        <li>All projects created under your account.</li>
+        <li>All active, completed, and history notes (text, images, and audio recordings) from both the database and media storage buckets.</li>
+      </ul>
+      <p>No copies of your notes or uploaded files are retained after deletion.</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html"><span class="lang-es">Inicio</span><span class="lang-en">Home</span></a>
+      <a href="privacy.html"><span class="lang-es">Privacidad</span><span class="lang-en">Privacy</span></a>
+      <a href="terms.html"><span class="lang-es">Términos</span><span class="lang-en">Terms</span></a>
+      <a href="eula.html">EULA</a>
+      <a href="delete-account.html"><span class="lang-es">Eliminar cuenta</span><span class="lang-en">Delete account</span></a>
+      <a href="support.html"><span class="lang-es">Soporte</span><span class="lang-en">Support</span></a>
+    </div>
+    <div>© 2026 MSC (Mi Santa Cabeza) · NekuLab</div>
+  </footer>
+</body>
+
+</html>
